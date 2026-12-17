@@ -1,0 +1,16 @@
+{
+  "package": "@dualview/core",
+  "version": "0.1.0",
+  "files": {
+    "public/fixtures/sample.json": "0100e5f3c17c9e66e55a60cf7abd8d86b2aea9838115d5f70f07af0391383807",
+    "vendor/dualview-core/src/balances.ts": "972055f632942a14545998e8c5287f8e51d08734591dd46feb35894fda302638",
+    "vendor/dualview-core/src/decode/calls.ts": "1d432625661683a5fdefadc51a49b7788e260bb8d8bc48684c89ab98c637a867",
+    "vendor/dualview-core/src/decode/envelope.ts": "602be06b5912cfe171241070da963728a6a1af6a9ae51c64741145343c421d90",
+    "vendor/dualview-core/src/decode/meta.ts": "6afa908bc2d4e96111614580fcf1b1adc64a8bdedb7d692150e7d25c343ab416",
+    "vendor/dualview-core/src/decode/sac.ts": "d2cb2825985afaa748c145e8e53e27e6540f3ef5936f9f88e3f1b60aaa6282b2",
+    "vendor/dualview-core/src/decode/values.ts": "422ec17262b1b8e5b4b92bf46fcb895797a2acc9ce855a438cc454d1154e4ae9",
+    "vendor/dualview-core/src/fetch.ts": "88e9a853107ad88a20e41515460bfa4584dc7ca507f0298ddf43b42fd91bd6b9",
+    "vendor/dualview-core/src/index.ts": "5e4048ee9c5c49e37bd7592bd2a4df7d889f7531999f9af4d7ca3537a097ca7c",
+    "vendor/dualview-core/src/model.ts": "142ec69d84449f2db0b34f7bc3bfbcbe73bb3d011be81a13afa5d5641c9d8804"
+  }
+}
